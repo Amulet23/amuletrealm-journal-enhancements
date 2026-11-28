@@ -1,10 +1,10 @@
 # AmuletRealm Journal Enhancements
 
-**Current release:** v0.3.4
-**Verified environment:** Foundry VTT v14 Build 370, D&D 5e
-**Status:** Scene navigation and camera synchronisation tested in
-Heroes of the Borderlands. Macallan whisky functionality partially
-tested; further validation pending.
+### v0.3.5 — 28 November 2026
+
+- Verified compatibility with Foundry VTT v14.371.
+- Compatibility and manifest update only.
+- No changes to existing module functionality.
 
 ## Features
 
